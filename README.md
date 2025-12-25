@@ -1,9 +1,4 @@
-## Hi there 👋
-
-<!--
-**Uday-Roy/Uday-Roy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:# 💫 About Me:
+# 💫 About Me:
 # 👋 Hi, I'm Uday Kumar Roy<br><br>🚀 MERN Full Stack Developer | BCA Final Year Student (2026)<br><br>## 👨‍💻 About Me<br><br>I'm a **final-year Bachelor of Computer Applications (BCA) student** and an **aspiring MERN Full Stack Developer** with hands-on experience in building modern, scalable web applications.<br><br>I enjoy working across the **entire web stack** — from crafting responsive user interfaces to designing secure backend APIs and deploying applications to the cloud.<br><br>I focus on **clean code, real-world problem solving, and production-ready development**.<br><br><br>## 🛠️ Tech Stack<br><br>### 💻 Frontend<br>- HTML5, CSS3, JavaScript (ES6+)<br>- React.js (Hooks, Component Architecture)<br>- Next.js (SSR, Routing, SEO)<br>- Redux (Basic)<br>- Tailwind CSS<br><br>### 🔧 Backend<br>- Node.js<br>- Express.js<br>- RESTful APIs<br>- MVC Architecture<br><br>### 🗄️ Database<br>- MongoDB<br>- Mongoose ODM<br><br>### 🔐 Authentication & Security<br>- JWT (JSON Web Tokens)<br>- bcrypt (Password Hashing)<br>- Role-Based Access Control (RBAC)<br><br>### ⚙️ Tools & Utilities<br>- Git & GitHub<br>- Postman<br>- VS Code<br>- npm<br>- Jest (Basic)<br><br>### ☁️ Deployment & Cloud<br>- Render (Backend)<br>- Vercel (Next.js)<br>- Netlify (Frontend)<br>- AWS (EC2, S3 – Basic)<br><br>### 🧠 System Design & DevOps (Basics)<br>- Client–Server Architecture<br>- REST API Design Principles<br>- Docker (Basic)<br>- Load Balancing & Scalability Concepts<br><br><br>## 📌 What I'm Currently Doing<br>- Building full-stack MERN applications<br>- Improving backend architecture & API performance<br>- Learning system design and DevOps fundamentals<br>- Preparing for entry-level full stack developer roles<br><br><br>## 🎯 Career Goal<br><br>To start my career as a **MERN Full Stack Developer**, contribute to impactful products, and grow as a software engineer by solving real-world problems.<br><br><br>## 📫 Connect With Me<br><br>- 📧 Email: **udayroytech@gmail.com**<br>- 💼 LinkedIn: [linkedin.com/in/udaykrroy](https://www.linkedin.com/in/udaykrroy)<br>- 🧑‍💻 GitHub: [github.com/Uday-Roy](https://github.com/Uday-Roy)<br><br><br>⭐ *If you like my work, feel free to star my repositories and connect with me!*
 
 
@@ -27,5 +22,3 @@ Here are some ideas to get you started:# 💫 About Me:
 [![](https://visitcount.itsvg.in/api?id=Uday-Roy&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-
